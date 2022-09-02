@@ -13,3 +13,22 @@
 - https://www.youtube.com/watch?v=it-YlsJeoTs&list=PLcwrIWK7WBcQFJEHp2SfQXtQHUj3CSV-S
 - https://youtube.com/playlist?list=PLGjZwEtPN7j8b9dPA0HrtJDptOB69B506
 - https://docs.microsoft.com/en-us/certifications/azure-fundamentals/
+
+
+### Azure Learning Path Resources
+
+To qualify
+
+Data engineering learning path 
+
+https://docs.microsoft.com/en-us/learn/paths/azure-
+for-the-data-engineer/
+
+Data Science Learning Path
+
+https://docs.microsoft.com/en-us/learn/paths/perform-data-science-azure-
+databricks/
+
+Data Fundamentals Path
+
+https://docs.microsoft.com/en-us/certifications/azure-data-fundamentals/
