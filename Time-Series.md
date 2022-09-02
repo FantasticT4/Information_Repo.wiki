@@ -1,8 +1,11 @@
-# What time is it? **Time Series** time!! Below are resources to familiarize yourself with Time series data analysis
+# What time is it? **Time Series** time!! 
+
+
+## Below are resources to familiarize yourself with Time series data analysis
 
 
 
-## Useful links
+### ## Useful links
 
 https://www.machinelearningplus.com/time-series/time-series-analysis-python/
 
