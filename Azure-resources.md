@@ -1,8 +1,11 @@
-# **Azure what? Azure who?**  Below are resources to better familiarize yourself with Azure
+# **Azure what? Azure who?**  
+
+
+## Below are resources to better familiarize yourself with Azure
 
 
 
-## YouTube videos' 
+### ## YouTube videos' 
 
 
 - https://www.youtube.com/watch?v=6bM8LPsVoic
