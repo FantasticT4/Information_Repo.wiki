@@ -31,3 +31,6 @@ databricks/
 Data Fundamentals Path
 
 https://docs.microsoft.com/en-us/certifications/azure-data-fundamentals/
+
+Udemy Azure Data Brick course
+https://www.udemy.com/course/azure-databricks-spark-core-for-data-engineers/ 
