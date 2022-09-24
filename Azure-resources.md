@@ -40,5 +40,4 @@ https://www.udemy.com/course/azure-databricks-spark-core-for-data-engineers/
 https://youtu.be/TEtpvdnULZ8
 
 **Using Logic App to extract zip files automatically**
-
 https://www.youtube.com/watch?v=liyiBUV7ICw
