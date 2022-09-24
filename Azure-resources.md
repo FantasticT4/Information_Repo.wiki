@@ -36,8 +36,9 @@ Udemy Azure Data Brick course
 https://www.udemy.com/course/azure-databricks-spark-core-for-data-engineers/ 
 
 
-#How to unzip multiple zip files from a diectory in blob storage using azure databrick factory
+**How to unzip multiple zip files from a diectory in blob storage using azure databrick factory**
 https://youtu.be/TEtpvdnULZ8
 
-#Using Logic App to extract zip files automatically
+**Using Logic App to extract zip files automatically**
+
 https://www.youtube.com/watch?v=liyiBUV7ICw
